@@ -1,0 +1,16 @@
+# Ignorar entorno virtual
+venv/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Base de datos local (Render usa otra)
+*.db
+
+# Configuración local de instancia
+instance/
+
+# Archivos temporales
+*.log
+*.sqlite
